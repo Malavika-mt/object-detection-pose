@@ -1,0 +1,9 @@
+# ignore video outputs
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Python cache
+__pycache__/
+*.pyc
